@@ -1,0 +1,25 @@
+2026-10-19T15:58:30.004139+07:00 SOC101-ubuntu sshd[23566]: exited MaxStartups throttling after 00:21:03, 3 connections dropped
+2026-10-19T15:58:30.079334+07:00 SOC101-ubuntu sshd[38162]: Received disconnect from 192.168.56.102 port 54498:11: Bye Bye [preauth]
+2026-10-19T15:58:30.079626+07:00 SOC101-ubuntu sshd[38162]: Disconnected from authenticating user ikaris88 192.168.56.102 port 54498 [preauth]
+2026-10-19T15:58:30.501754+07:00 SOC101-ubuntu sshd[38165]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.102  user=ikaris88
+2026-10-19T15:58:30.553948+07:00 SOC101-ubuntu sshd[38166]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.102  user=ikaris88
+2026-10-19T15:58:30.571920+07:00 SOC101-ubuntu sshd[38164]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.102  user=ikaris88
+2026-10-19T15:58:30.586701+07:00 SOC101-ubuntu sshd[38168]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.102  user=ikaris88
+2026-10-19T15:58:30.590444+07:00 SOC101-ubuntu sshd[38167]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.102  user=ikaris88
+2026-10-19T15:58:30.599034+07:00 SOC101-ubuntu sshd[38170]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.102  user=ikaris88
+2026-10-19T15:58:32.414842+07:00 SOC101-ubuntu sshd[38165]: Failed password for ikaris88 from 192.168.56.102 port 54510 ssh2
+2026-10-19T15:58:32.471294+07:00 SOC101-ubuntu sshd[38166]: Failed password for ikaris88 from 192.168.56.102 port 54526 ssh2
+2026-10-19T15:58:32.489143+07:00 SOC101-ubuntu sshd[38164]: Failed password for ikaris88 from 192.168.56.102 port 54500 ssh2
+2026-10-19T15:58:32.505924+07:00 SOC101-ubuntu sshd[38168]: Failed password for ikaris88 from 192.168.56.102 port 54554 ssh2
+2026-10-19T15:58:32.506742+07:00 SOC101-ubuntu sshd[38167]: Failed password for ikaris88 from 192.168.56.102 port 54538 ssh2
+2026-10-19T15:58:32.515941+07:00 SOC101-ubuntu sshd[38170]: Failed password for ikaris88 from 192.168.56.102 port 54566 ssh2
+2026-10-19T15:58:34.573356+07:00 SOC101-ubuntu sshd[38165]: Failed password for ikaris88 from 192.168.56.102 port 54510 ssh2
+2026-10-19T15:58:34.690482+07:00 SOC101-ubuntu sshd[38167]: Failed password for ikaris88 from 192.168.56.102 port 54538 ssh2
+2026-10-19T15:58:34.699057+07:00 SOC101-ubuntu sshd[38170]: Failed password for ikaris88 from 192.168.56.102 port 54566 ssh2
+2026-10-19T15:58:34.704942+07:00 SOC101-ubuntu sshd[38164]: Failed password for ikaris88 from 192.168.56.102 port 54500 ssh2
+2026-10-19T15:58:34.712489+07:00 SOC101-ubuntu sshd[38168]: Failed password for ikaris88 from 192.168.56.102 port 54554 ssh2
+2026-10-19T15:58:34.732173+07:00 SOC101-ubuntu sshd[38166]: Failed password for ikaris88 from 192.168.56.102 port 54526 ssh2
+2026-10-19T15:58:36.717848+07:00 SOC101-ubuntu sshd[38166]: Failed password for ikaris88 from 192.168.56.102 port 54526 ssh2
+2026-10-19T15:58:36.755348+07:00 SOC101-ubuntu sshd[38170]: Failed password for ikaris88 from 192.168.56.102 port 54566 ssh2
+2026-10-19T15:58:36.757188+07:00 SOC101-ubuntu sshd[38168]: Failed password for ikaris88 from 192.168.56.102 port 54554 ssh2
+2026-10-19T15:58:36.760220+07:00 SOC101-ubuntu sshd[38164]: Failed password for ikaris88 from 192.168.56.102 port 54500 ssh2
